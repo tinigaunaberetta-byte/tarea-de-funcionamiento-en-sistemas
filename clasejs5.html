@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function validar() {
+             let valor = document.getElementById("campo").value;
+             if (valor == "") {
+                alert("El campo esta vacio");
+             } else {
+                alert("El campo tiene contenido");
+             }     
+        }
+    </script>
+</head>
+<body>
+    <h1>Clase JS</h1>
+    <input type="text" id="campo">
+    <button onclick="validar()">Validar</button>
+    
+    
+</body>
+</html>

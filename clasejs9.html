@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function verificarNota() {
+            let nota = document.getElementById("nota").value;
+            if (nota >= 70) {
+                alert("aprobado");
+            } else {
+                alert("reprobado");
+            }
+        }
+      
+    </script>
+</head>
+<body>
+    <h1>Clase JS</h1>
+    <input type="number" id="nota" placeholder="Ingrese su nota">
+    <button onclick="verificarNota()">Verificar nota</button>
+</body>
+</html> 
